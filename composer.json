@@ -74,7 +74,7 @@
         "yiisoft/router": "^4.0.2",
         "yiisoft/router-fastroute": "^4.0.3",
         "yiisoft/session": "^3.0.3",
-        "yiisoft/validator": "^2.6.1",
+        "yiisoft/validator": "^2.6.2",
         "yiisoft/view": "^12.2.4",
         "yiisoft/yii-http": "^1.1.1",
         "yiisoft/yii-runner-console": "^2.2.1",
