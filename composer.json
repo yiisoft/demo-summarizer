@@ -44,7 +44,7 @@
         "league/flysystem": "^3.36.0",
         "league/flysystem-aws-s3-v3": "^3.35.3",
         "league/flysystem-local": "^3.35.3",
-        "php-amqplib/php-amqplib": "^3.7.5",
+        "php-amqplib/php-amqplib": "^3.8.0",
         "psr/container": "^2.0.2",
         "psr/http-factory": "^1.1",
         "psr/http-message": "^2.0",
